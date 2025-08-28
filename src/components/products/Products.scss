@@ -1,0 +1,33 @@
+
+  
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+    img {
+        height: 180px;
+        margin-bottom: 12px;
+    }
+    h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+        color: #333;
+    }
+    p {
+        font-size: 14px;
+        margin: 6px 0;
+        color: #555;
+    }
+    b {
+        color: #222;
+      }
+      
+}
+  
+  
